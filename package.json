@@ -18,7 +18,7 @@
     },
     "dependencies": {
         "@tailwindcss/postcss": "^4.1.12",
-        "preline": "3.2",
+        "preline": "4.1",
         "vite-plugin-static-copy": "3.3"
     }
 }
