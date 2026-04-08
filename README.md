@@ -65,25 +65,11 @@ Whether you are a solo freelancer managing a handful of clients or an enterprise
 
 The Liberu ecosystem contains a number of companion repositories and packages that extend or demonstrate functionality used in this boilerplate.
 
-| Project | Repository | Short description |
-|---|---:|---|
-| Accounting | [liberu-accounting/accounting-laravel](https://github.com/liberu-accounting/accounting-laravel) | Accounting and invoicing features tailored for Laravel applications. |
-| Automation | [liberu-automation/automation-laravel](https://github.com/liberu-automation/automation-laravel) | Automation tooling and workflow integrations for Laravel projects. |
-| Billing | [liberu-billing/billing-laravel](https://github.com/liberu-billing/billing-laravel) | Subscription and billing management integrations (payments, invoices). |
-| Boilerplate (core) | [liberusoftware/boilerplate](https://github.com/liberusoftware/boilerplate) | Core starter and shared utilities used across Liberu projects. |
-| Browser Game | [liberu-browser-game/browser-game-laravel](https://github.com/liberu-browser-game/browser-game-laravel) | Example Laravel-based browser game platform and mechanics. |
-| CMS | [liberu-cms/cms-laravel](https://github.com/liberu-cms/cms-laravel) | Content management features and modular page administration. |
-| Control Panel | [liberu-control-panel/control-panel-laravel](https://github.com/liberu-control-panel/control-panel-laravel) | Administration/control-panel components for managing services. |
-| CRM | [liberu-crm/crm-laravel](https://github.com/liberu-crm/crm-laravel) | Customer relationship management features and integrations. |
-| E‑commerce | [liberu-ecommerce/ecommerce-laravel](https://github.com/liberu-ecommerce/ecommerce-laravel) | E‑commerce storefront, product and order management. |
-| Genealogy | [liberu-genealogy/genealogy-laravel](https://github.com/liberu-genealogy/genealogy-laravel) | Family tree and genealogy features built on Laravel. |
-| Maintenance | [liberu-maintenance/maintenance-laravel](https://github.com/liberu-maintenance/maintenance-laravel) | Scheduling, tracking and reporting for maintenance tasks. |
-| Real Estate | [liberu-real-estate/real-estate-laravel](https://github.com/liberu-real-estate/real-estate-laravel) | Property listings and real-estate management features. |
-| Social Network | [liberu-social-network/social-network-laravel](https://github.com/liberu-social-network/social-network-laravel) | Social features, profiles, feeds and messaging for Laravel apps. |
+
 
 If you maintain or use one of these projects and would like a more detailed description or different categorisation, open an issue or submit a pull request and we will update the list. Contributions and cross-repo collaboration are warmly encouraged.
 
-## [Hosted Application Packages](https://liberu.co.uk/order/main/packages/applications/?group_id=3)
+
 
 Prefer a managed deployment? Browse our hosted application packages — fully configured instances of Liberu CRM ready to use within minutes.
 
@@ -118,14 +104,11 @@ The script will:
 >
 > **Note 2:** The script runs database seeders — make sure this is intentional before proceeding.
 
-#### Graphical Installer
-
-If you prefer a point-and-click experience, a graphical installer is also available. Download and run it from the [releases page](https://github.com/liberu-crm/crm-laravel/releases) and follow the on-screen prompts — no terminal knowledge required.
 
 ### Option 2 — Manual Installation
 
 ```bash
-git clone https://github.com/liberu-crm/crm-laravel.git
+gh repo clone Sibghat001/CRM-Laravel-Liberu
 cd crm-laravel
 composer install
 cp .env.example .env
